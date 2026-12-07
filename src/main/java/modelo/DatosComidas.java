@@ -1,12 +1,13 @@
 package modelo;
-
+import java.io.Serializable;
 // esto es para las equivalencias, que seria par de grupo y porciones
 // sirve para decir cuantas porciones aporta un alimento a un grupo (y tambien para meta en las porciones del menu)
 
 // estaba pensando en usar map en lugar de arrays, que en teoria lo dejaria hacer mas sencillo
 // pero no ando muy bien familiarizado con esos y no estoy a alturas de la fecha de entrega como para ponerme a buscar ¯\_(ツ)_/¯
 
-public class DatosComidas{
+public class DatosComidas implements Serializable{
+    // ^ lo mismo de serializable de alimento
     
     private final String grupo;
     private final double porciones;

@@ -1,12 +1,16 @@
 package modelo;
 
 import java.util.ArrayList;
-
+import java.io.Serializable;
 
 
 // en Alimento, estan los datos q comparten todos los alimentos del catalogo
 
-public abstract class Alimento {
+public abstract class Alimento implements Serializable {
+    // ^ serializable para decir q obj de una clase se pueden convertir en secuencias de bytes (osae binario )para guardarse
+    // el codigo se me jodia a cada rato, y x lo q investigue esto se ocupaba 100%
+    // pq sino manda NotSerializableException
+
     private final String codigo;
     private final String nombre;
     private final String porcionRecomendada;
