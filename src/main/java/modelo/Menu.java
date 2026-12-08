@@ -181,11 +181,11 @@ public class Menu implements Serializable {
     }
 
     public ArrayList<DatosComidas> getMetas() {
-        return metas;
+        return new ArrayList<>(metas);
     }
 
     public ArrayList<TiempoComida> getTiempos() {
-        return tiempos;
+        return new ArrayList<>(tiempos);
     }
 
     
