@@ -12,7 +12,7 @@ import modelo.TiempoComida;
 // tiene fecha, presupuesto, tiempos, alimentos x tiempo, kcal y porciones x grupo
 // esto no imprime en consola, solo devuelve el txt ya formateado y bonito 
 
-class ResumenMenu {
+public class ResumenMenu {
 
     private ResumenMenu() {
     }
@@ -80,6 +80,10 @@ class ResumenMenu {
     // formatea nums eliminando decimales q no se ocupan (2.0 -> "2", 1.5 -> "1.5") 
     // para q la salida no se vea bien cochina
     static String num(double valor) {
+        valor = Math.round(valor * 100) / 100.0;
+        // ^ estuve haciendo algunos tests con unos archivos temporales en mi maquina
+        // y habia un error que ocurrio aveces con decimales, donde salian resultados rarisimos
+        // esto lo arregla, pq era problema de redondeo
         if (valor == Math.rint(valor)) {
             return String.format(Locale.ROOT, "%d", (long) valor);
         } else {
