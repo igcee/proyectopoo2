@@ -140,7 +140,6 @@ COM18|COMPUESTOS|Batido de yogur y moras|1 vaso|185|MEDIO|N|N|N|S|LACTEOS=1,FRUT
 COM19|COMPUESTOS|Ensalada de frutas con yogur|1 taza|190|MEDIO|N|N|N|S|FRUTAS=1,LACTEOS=1
 COM20|COMPUESTOS|Pollo empanizado con trigo y ensalada|1 plato|470|MEDIO|S|N|S|N|PROTEINA=2,HARINAS=1,VEGETALES=1
 COM21|COMPUESTOS|Prensadita de pollo|1 unidad|220|MEDIO|N|N|N|N|HARINAS=1,PROTEINA=1
-COM22|COMPUESTOS|Prensadita de queso|1 unidad|240|MEDIO|N|N|N|N|HARINAS=1,PROTEINA=1
 LIB01|LIBRES|Agua natural|1 vaso|0|BAJO|N|N|N|N|
 LIB02|LIBRES|Agua con gas sin azúcar|1 vaso|0|BAJO|N|N|N|N|
 LIB03|LIBRES|Agua con rodajas de pepino|1 vaso|2|BAJO|N|N|N|N|
