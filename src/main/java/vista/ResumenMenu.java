@@ -12,7 +12,7 @@ import modelo.TiempoComida;
 // tiene fecha, presupuesto, tiempos, alimentos x tiempo, kcal y porciones x grupo
 // esto no imprime en consola, solo devuelve el txt ya formateado y bonito 
 
-class ResumenMenu {
+public class ResumenMenu {
 
     private ResumenMenu() {
     }
