@@ -33,7 +33,8 @@ final class DetalleAlimento {
                     sb.append(", ");
                 }
                 DatosComidas d = equivalencias.get(i);
-                sb.append(d.getGrupo()).append('=').append(d.getPorciones());
+                sb.append(d.getGrupo()).append('=').append(ResumenMenu.num(d.getPorciones()));
+                // ^ lo cambie para q use lo de porciones de ResumenMenu
             }
         }
         return sb.toString();
