@@ -16,7 +16,7 @@ public class Main {
         Scanner entrada = new Scanner(System.in);
         try {
             ControladorCatalogo catalogo = ControladorCatalogo.cargar(
-                    new CatalogoTxtRepositorio("datos/CatalogoNutricionalXX.txt"));
+                    new CatalogoTxtRepositorio("datos/CatalogoNutricional05.txt"));
             MenuBinRepositorio menus = new MenuBinRepositorio("menus");
             ControladorMenu menu = new ControladorMenu(catalogo.getCatalogo(), menus);
             VistaCatalogo vistaCatalogo = new VistaCatalogo(catalogo, entrada, System.out);
