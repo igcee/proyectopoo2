@@ -8,6 +8,7 @@ import modelo.ItemMenu;
 import modelo.Menu;
 import modelo.TiempoComida;
 
+import modelo.DatosComidas;
 // convierte menu en lo de resumen (de RF-04)
 // tiene fecha, presupuesto, tiempos, alimentos x tiempo, kcal y porciones x grupo
 // esto no imprime en consola, solo devuelve el txt ya formateado y bonito 
@@ -45,7 +46,9 @@ public class ResumenMenu {
                     double kcal = alimento.calcularKcal(cantidad);
                     subtotal += kcal;
 
-                    sb.append("   - ").append(alimento.getNombre()).append(": ").append(porciones(cantidad)).append(" de ").append(alimento.getPorcionRecomendada()).append(" = ").append(num(kcal)).append(" kcal\n");
+                    //sb.append("   - ").append(alimento.getNombre()).append(": ").append(porciones(cantidad)).append(" de ").append(alimento.getPorcionRecomendada()).append(" = ").append(num(kcal)).append(" kcal\n");
+                    sb.append("   - ").append(alimento.getNombre()).append(": ").append(porciones(cantidad)).append(" de ").append(alimento.getPorcionRecomendada()).append(" = ").append(num(kcal)).append(" kcal").append(aportesTexto(itemcillos)).append("\n");
+                    // ^ le meti para q muestre aportes, q me habia saltado del enunciado
                 }
                 sb.append("   Subtotal: ").append(num(subtotal)).append(" kcal\n");
             }
@@ -106,4 +109,20 @@ public class ResumenMenu {
             return num(cantidad) + " porciones";
         }
     }
+
+    private static String aportesTexto(ItemMenu item) {
+        ArrayList<DatosComidas> aportes = LectorMenu.aportes(item);
+        if (aportes.isEmpty()) {
+            return "";
+        }
+
+        ArrayList<String> partes = new ArrayList<>();
+        for (DatosComidas a : aportes) {
+            partes.add(num(a.getPorciones()) + " " + a.getGrupo());
+        }
+        
+        return " [aporta: " + String.join(", ", partes) + "]";
+}
+
+
 }

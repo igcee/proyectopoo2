@@ -13,6 +13,9 @@ import java.nio.file.StandardCopyOption;
 import java.util.ArrayList;
 import java.util.Collections;
 import modelo.Menu;
+import java.io.StreamCorruptedException; // le meti esto para q sepa cuando archivo esta corrupto o da;ado
+// es mas q todo pq si el archivo no se lograba abrir, salia el mismo mensaje si es q estaba corrputo
+
 
 // para menu en archivo .bin
 // por ejemplo, el menu del lunes 15/11/2026 se llamaria "L15-11-2026.bin"
@@ -73,6 +76,10 @@ public class MenuBinRepositorio implements RepositorioMenu {
                 throw new ErrorArchivoException("El archivo \"" + ruta.getFileName() + "\" no contiene un menu valido. El archivo se conserva sin cambios.");
             }
             return (Menu) leido;
+        } catch (StreamCorruptedException e) {
+            throw new ErrorArchivoException("\"" + ruta.getFileName() + "\" esta posiblemente danado o corrupto. El archivo se conserva sin cambios.", e);
+            // ^ con esto q le meti ahora si sale un buen msj cuando la razon de q no se abria es archivo corrupto o danado
+            // este catch tiene q ir antes q el q esta aca abajo, pq sino mandaba un error al compilar bien raro
         } catch (IOException | ClassNotFoundException e) {
             throw new ErrorArchivoException("No se pudo leer \"" + ruta.getFileName() + "\": " + e.getMessage() + ". El archivo se conserva sin cambios.", e);
         }
@@ -94,7 +101,7 @@ public class MenuBinRepositorio implements RepositorioMenu {
         } 
         
         catch (IOException e) {
-            throw new ErrorArchivoException("No se pudo leer la carpeta de diseños: " + e.getMessage(), e);
+            throw new ErrorArchivoException("No se pudo leer la carpeta de disenos: " + e.getMessage(), e);
         }
 
         Collections.sort(nombres);

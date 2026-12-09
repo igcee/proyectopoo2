@@ -126,8 +126,7 @@ public class Menu implements Serializable {
             throw new ErrorSustitucionException("Los dos alimentos deben tener al menos una equivalencia.");
         }
         if (!mismasEquivalencias(viejo.aportes(), candidato.aportes())) {
-            throw new ErrorSustitucionException("Las equivalencias son distintas: " + viejo.getAlimento().getNombre()
-                    + " aporta " + viejo.aportes() + " y " + nuevo.getNombre() + " aporta " + candidato.aportes() + ".");
+            throw new ErrorSustitucionException("Las equivalencias son distintas: " + viejo.getAlimento().getNombre() + " aporta " + textoAportes(viejo.aportes()) + " y " + nuevo.getNombre() + " aporta " + textoAportes(candidato.aportes()) + ".");
         }
         double nuevoTotal = kcalAcumuladas() - viejo.kcal() + candidato.kcal();
         if (nuevoTotal > presupuestoKcal + MARGEN) {
@@ -156,6 +155,32 @@ public class Menu implements Serializable {
         }
         return true;
     }
+
+    // esto lo meti para q se vea mas bonita la salida, en lugar de "aporta [DatosComidas [grupo=HARINAS, porciones=1.0], DatosComidas [grupo=PROTEINA, ...]]"
+    private String textoAportes(ArrayList<DatosComidas> aportes) {
+        ArrayList<String> partes = new ArrayList<>();
+
+        for (DatosComidas aportecillos : aportes) {
+            double porciones = aportecillos.getPorciones();
+            String valorFormateado;
+
+            // si num no tiene decimales, se muestra como entero y ya (x ejemplo 2.0 se muestra como 2)
+            if (porciones == Math.rint(porciones)) {
+                valorFormateado = String.valueOf((long) porciones);
+            } 
+            else {
+                valorFormateado = String.valueOf(porciones);
+            }
+
+            partes.add(valorFormateado + " de " + aportecillos.getGrupo());
+        }
+
+        return String.join(" y ", partes);
+    }
+
+
+
+
 
     @Override
     public String toString() {

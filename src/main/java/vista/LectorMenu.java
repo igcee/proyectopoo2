@@ -71,4 +71,9 @@ final class LectorMenu {
     static double cantidad(ItemMenu i) {
         return i.getCantidad();
     }
+
+    // viendo lo del enunciado, me fije q faltaba mostrar de alimento las porciones, kcal Y LAS EQUIVALENCIAS
+    static ArrayList<DatosComidas> aportes(ItemMenu i) {
+        return i.aportes();
+}
 }
