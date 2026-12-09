@@ -1,0 +1,183 @@
+codigo|familia|nombre|porcion_recomendada|kcal_por_porcion|nivel_glicemico_familia|gluten_o_derivados|alto_en_fibra|alto_en_sodio|alto_en_antioxidantes|equivalencias
+LAC01|LACTEOS|Leche entera|1 taza|150|BAJO|N|N|N|N|
+LAC02|LACTEOS|Leche semidescremada|1 taza|120|BAJO|N|N|N|N|
+LAC03|LACTEOS|Leche descremada|1 taza|85|BAJO|N|N|N|N|
+LAC04|LACTEOS|Leche deslactosada|1 taza|110|BAJO|N|N|N|N|
+LAC05|LACTEOS|Yogur natural|170 g|110|BAJO|N|N|N|N|
+LAC06|LACTEOS|Yogur griego natural|170 g|125|BAJO|N|N|N|N|
+LAC07|LACTEOS|Yogur con galleta de trigo|170 g|190|BAJO|S|N|N|N|
+LAC08|LACTEOS|Kéfir natural|1 taza|120|BAJO|N|N|N|N|
+LAC09|LACTEOS|Queso fresco|30 g|85|BAJO|N|N|N|N|
+LAC10|LACTEOS|Queso mozzarella|30 g|90|BAJO|N|N|N|N|
+LAC11|LACTEOS|Queso cheddar|30 g|120|BAJO|N|N|N|N|
+LAC12|LACTEOS|Queso procesado salado|30 g|95|BAJO|N|N|S|N|
+LAC13|LACTEOS|Queso cottage|1/2 taza|110|BAJO|N|N|S|N|
+LAC14|LACTEOS|Ricota|1/4 taza|105|BAJO|N|N|N|N|
+LAC15|LACTEOS|Bebida de soya sin azúcar|1 taza|80|BAJO|N|N|N|N|
+LAC16|LACTEOS|Bebida de almendra sin azúcar|1 taza|40|BAJO|N|N|N|N|
+LAC17|LACTEOS|Bebida de arroz|1 taza|110|BAJO|N|N|N|N|
+LAC18|LACTEOS|Bebida de avena y malta de cebada|1 taza|135|BAJO|S|N|N|N|
+LAC19|LACTEOS|Yogur de soya natural|170 g|105|BAJO|N|N|N|N|
+LAC20|LACTEOS|Yogur vegetal con fibra añadida|170 g|130|BAJO|N|S|N|N|
+VEG01|VEGETALES|Espinaca cocida|1/2 taza|20|BAJO|N|N|N|S|
+VEG02|VEGETALES|Acelga cocida|1/2 taza|20|BAJO|N|N|N|S|
+VEG03|VEGETALES|Brócoli cocido|1 taza|55|BAJO|N|S|N|S|
+VEG04|VEGETALES|Coliflor cocida|1 taza|35|BAJO|N|N|N|N|
+VEG05|VEGETALES|Repollo morado|1 taza|30|BAJO|N|N|N|S|
+VEG06|VEGETALES|Lechuga romana|1 taza|10|BAJO|N|N|N|N|
+VEG07|VEGETALES|Pepino|1 taza|15|BAJO|N|N|N|N|
+VEG08|VEGETALES|Chayote cocido|1 taza|40|BAJO|N|N|N|N|
+VEG09|VEGETALES|Zucchini cocido|1 taza|30|BAJO|N|N|N|N|
+VEG10|VEGETALES|Vainicas cocidas|1 taza|45|BAJO|N|S|N|N|
+VEG11|VEGETALES|Espárragos cocidos|1 taza|40|BAJO|N|N|N|N|
+VEG12|VEGETALES|Berenjena asada|1 taza|45|BAJO|N|N|N|N|
+VEG13|VEGETALES|Chile dulce rojo|1 taza|45|BAJO|N|N|N|S|
+VEG14|VEGETALES|Tomate|1 taza|30|BAJO|N|N|N|S|
+VEG15|VEGETALES|Rábano|1 taza|20|BAJO|N|N|N|N|
+VEG16|VEGETALES|Apio|1 taza|15|BAJO|N|N|N|N|
+VEG17|VEGETALES|Hongos cocidos|1 taza|45|BAJO|N|N|N|N|
+VEG18|VEGETALES|Coles de Bruselas cocidas|1 taza|60|BAJO|N|S|N|S|
+VEG19|VEGETALES|Pepinillos en salmuera|1/2 taza|15|BAJO|N|N|S|N|
+VEG20|VEGETALES|Zanahoria cruda|1 taza|50|BAJO|N|N|N|S|
+FRU01|FRUTAS|Manzana con cáscara|1 unidad mediana|95|MEDIO|N|N|N|N|
+FRU02|FRUTAS|Pera con cáscara|1 unidad mediana|100|MEDIO|N|S|N|N|
+FRU03|FRUTAS|Banano|1 unidad mediana|105|MEDIO|N|N|N|N|
+FRU04|FRUTAS|Naranja|1 unidad mediana|65|MEDIO|N|N|N|S|
+FRU05|FRUTAS|Mandarina|2 unidades pequeñas|75|MEDIO|N|N|N|S|
+FRU06|FRUTAS|Papaya|1 taza|60|MEDIO|N|N|N|S|
+FRU07|FRUTAS|Piña|1 taza|80|MEDIO|N|N|N|N|
+FRU08|FRUTAS|Mango|1 taza|100|MEDIO|N|N|N|S|
+FRU09|FRUTAS|Fresas|1 taza|50|MEDIO|N|N|N|S|
+FRU10|FRUTAS|Moras|1 taza|65|MEDIO|N|S|N|S|
+FRU11|FRUTAS|Arándanos|1 taza|85|MEDIO|N|N|N|S|
+FRU12|FRUTAS|Frambuesas|1 taza|65|MEDIO|N|S|N|S|
+FRU13|FRUTAS|Sandía|1 taza|45|MEDIO|N|N|N|N|
+FRU14|FRUTAS|Melón|1 taza|55|MEDIO|N|N|N|N|
+FRU15|FRUTAS|Uvas moradas|1 taza|105|MEDIO|N|N|N|S|
+FRU16|FRUTAS|Guayaba|1 taza|110|MEDIO|N|S|N|S|
+FRU17|FRUTAS|Kiwi|2 unidades pequeñas|85|MEDIO|N|N|N|S|
+FRU18|FRUTAS|Granadilla|2 unidades|80|MEDIO|N|N|N|N|
+FRU19|FRUTAS|Ciruela fresca|2 unidades|65|MEDIO|N|N|N|N|
+FRU20|FRUTAS|Ciruelas pasas|1/4 taza|105|MEDIO|N|N|N|N|
+HAR01|HARINAS|Arroz blanco cocido|100 g|130|ALTO|N|N|N|N|
+HAR02|HARINAS|Arroz integral cocido|1/2 taza|110|ALTO|N|N|N|N|
+HAR03|HARINAS|Papa hervida|1 unidad mediana|160|ALTO|N|N|N|N|
+HAR04|HARINAS|Camote asado|1 unidad mediana|110|ALTO|N|N|N|S|
+HAR05|HARINAS|Yuca hervida|1/2 taza|140|ALTO|N|N|N|N|
+HAR06|HARINAS|Plátano verde hervido|1/2 taza|115|ALTO|N|N|N|N|
+HAR07|HARINAS|Elote cocido|1/2 taza|75|ALTO|N|N|N|N|
+HAR08|HARINAS|Tortilla de maíz|1 unidad|60|ALTO|N|N|N|N|
+HAR09|HARINAS|Tortilla de trigo|1 unidad|140|ALTO|S|N|N|N|
+HAR10|HARINAS|Pan blanco de trigo|2 rebanadas|155|ALTO|S|N|N|N|
+HAR11|HARINAS|Pan integral de trigo con salvado|2 rebanadas|170|ALTO|S|S|N|N|
+HAR12|HARINAS|Pasta de trigo cocida|1/2 taza|110|ALTO|S|N|N|N|
+HAR13|HARINAS|Pasta integral de trigo cocida|1 taza|185|ALTO|S|S|N|N|
+HAR14|HARINAS|Avena cocida|1 taza|155|ALTO|N|N|N|N|
+HAR15|HARINAS|Cebada perlada cocida|1 taza|195|ALTO|S|S|N|N|
+HAR16|HARINAS|Quinoa cocida|1/2 taza|110|ALTO|N|N|N|N|
+HAR17|HARINAS|Cuscús de trigo cocido|1/2 taza|90|ALTO|S|N|N|N|
+HAR18|HARINAS|Galletas saladas de trigo|6 unidades|135|ALTO|S|N|S|N|
+HAR19|HARINAS|Cereal de maíz con malta de cebada|1 taza|120|ALTO|S|N|N|N|
+HAR20|HARINAS|Palomitas sin sal|3 tazas|95|ALTO|N|N|N|N|
+GRA01|GRASAS|Aceite de oliva|1 cucharadita|40|BAJO|N|N|N|N|
+GRA02|GRASAS|Aceite de canola|1 cucharadita|40|BAJO|N|N|N|N|
+GRA03|GRASAS|Aceite de girasol|1 cucharadita|40|BAJO|N|N|N|N|
+GRA04|GRASAS|Aceite de soya|1 cucharadita|40|BAJO|N|N|N|N|
+GRA05|GRASAS|Aceite de coco|1 cucharadita|40|BAJO|N|N|N|N|
+GRA06|GRASAS|Aceite de ajonjolí|1 cucharadita|40|BAJO|N|N|N|N|
+GRA07|GRASAS|Mantequilla sin sal|1 cucharadita|35|BAJO|N|N|N|N|
+GRA08|GRASAS|Margarina|1 cucharadita|35|BAJO|N|N|N|N|
+GRA09|GRASAS|Aguacate|1/2 unidad mediana|120|BAJO|N|S|N|N|
+GRA10|GRASAS|Aceitunas verdes en salmuera|10 unidades|55|BAJO|N|N|S|N|
+GRA11|GRASAS|Mayonesa|1 cucharada|95|BAJO|N|N|N|N|
+GRA12|GRASAS|Aderezo cremoso con malta de cebada|2 cucharadas|130|BAJO|S|N|S|N|
+GRA13|GRASAS|Almendras naturales|30 g|175|BAJO|N|N|N|N|
+GRA14|GRASAS|Nueces naturales|30 g|195|BAJO|N|N|N|N|
+GRA15|GRASAS|Maní tostado sin sal|30 g|175|BAJO|N|N|N|N|
+GRA16|GRASAS|Pistachos salados|30 g|170|BAJO|N|N|S|N|
+GRA17|GRASAS|Semillas de chía|2 cucharadas|120|BAJO|N|S|N|N|
+GRA18|GRASAS|Linaza molida|2 cucharadas|75|BAJO|N|N|N|N|
+GRA19|GRASAS|Tahini sin sal|1 cucharada|90|BAJO|N|N|N|N|
+GRA20|GRASAS|Mantequilla de maní sin sal|1 cucharada|95|BAJO|N|N|N|N|
+CAR01|PROTEINA|Pechuga de pollo asada|100 g|165|BAJO|N|N|N|N|
+CAR02|PROTEINA|Muslo de pollo sin piel|100 g|180|BAJO|N|N|N|N|
+CAR03|PROTEINA|Pechuga de pavo asada|100 g|145|BAJO|N|N|N|N|
+CAR04|PROTEINA|Lomo de res a la plancha|100 g|200|BAJO|N|N|N|N|
+CAR05|PROTEINA|Carne molida magra cocida|100 g|215|BAJO|N|N|N|N|
+CAR06|PROTEINA|Lomo de cerdo asado|100 g|190|BAJO|N|N|N|N|
+CAR07|PROTEINA|Tilapia a la plancha|100 g|130|BAJO|N|N|N|N|
+CAR08|PROTEINA|Salmón al horno|100 g|205|BAJO|N|N|N|N|
+CAR09|PROTEINA|Atún en agua sin sal añadida|100 g|115|BAJO|N|N|N|N|
+CAR10|PROTEINA|Sardinas en salmuera|100 g|185|BAJO|N|N|S|N|
+CAR11|PROTEINA|Camarones cocidos|100 g|100|BAJO|N|N|N|N|
+CAR12|PROTEINA|Huevo duro|1 unidad|75|BAJO|N|N|N|N|
+CAR13|PROTEINA|Claras de huevo cocidas|3 claras|50|BAJO|N|N|N|N|
+CAR14|PROTEINA|Jamón de pavo|60 g|75|BAJO|N|N|S|N|
+CAR15|PROTEINA|Salchicha con harina de trigo|1 unidad|150|BAJO|S|N|S|N|
+CAR16|PROTEINA|Tofu firme|100 g|110|BAJO|N|N|N|N|
+CAR17|PROTEINA|Tempeh de soya|100 g|195|BAJO|N|N|N|N|
+CAR18|PROTEINA|Seitán de trigo|100 g|140|BAJO|S|N|N|N|
+CAR19|PROTEINA|Lentejas cocidas sin sal|1/2 taza|115|BAJO|N|S|N|N|
+CAR20|PROTEINA|Frijoles negros cocidos sin sal|1/2 taza|115|BAJO|N|S|N|N|
+COM01|COMPUESTOS|Gallo pinto con frijoles negros|1 taza|240|MEDIO|N|S|N|N|HARINAS=1,PROTEINA=1
+COM02|COMPUESTOS|Casado con pollo a la plancha|1 plato|640|MEDIO|N|S|S|N|HARINAS=2,PROTEINA=2,VEGETALES=1,GRASAS=1
+COM03|COMPUESTOS|Arroz con pollo|1 taza|320|MEDIO|N|N|S|N|HARINAS=2,PROTEINA=1
+COM04|COMPUESTOS|Olla de carne|1 plato hondo|420|MEDIO|N|N|S|N|HARINAS=2,PROTEINA=1,VEGETALES=1
+COM05|COMPUESTOS|Sopa de lentejas y verduras|1 plato hondo|260|MEDIO|N|S|N|N|PROTEINA=1,VEGETALES=1
+COM06|COMPUESTOS|Sopa de pollo con fideos de trigo|1 plato hondo|270|MEDIO|S|N|S|N|HARINAS=1,PROTEINA=1
+COM07|COMPUESTOS|Ensalada de garbanzos y chile dulce|1 taza|230|MEDIO|N|S|N|S|PROTEINA=1,VEGETALES=1
+COM08|COMPUESTOS|Ensalada de quinoa y repollo morado|1 taza|250|MEDIO|N|S|N|S|HARINAS=1,VEGETALES=1
+COM09|COMPUESTOS|Sándwich de pollo en pan de trigo|1 unidad|390|MEDIO|S|N|S|N|HARINAS=2,PROTEINA=1
+COM10|COMPUESTOS|Hamburguesa de frijol con pan de trigo|1 unidad|430|MEDIO|S|S|S|N|HARINAS=2,PROTEINA=1
+COM11|COMPUESTOS|Pizza de queso con masa de trigo|1 porción|290|MEDIO|S|N|S|N|HARINAS=1,LACTEOS=1,GRASAS=1
+COM12|COMPUESTOS|Lasaña de carne con pasta de trigo|1 porción|410|MEDIO|S|N|S|N|HARINAS=2,PROTEINA=1,LACTEOS=1
+COM13|COMPUESTOS|Taco de pescado en tortilla de maíz|1 unidad|210|MEDIO|N|N|N|N|HARINAS=1,PROTEINA=1
+COM14|COMPUESTOS|Burrito de frijoles con tortilla de trigo|1 unidad|420|MEDIO|S|S|S|N|HARINAS=2,PROTEINA=1
+COM15|COMPUESTOS|Tamal de cerdo en masa de maíz|1 unidad|340|MEDIO|N|N|S|N|HARINAS=2,PROTEINA=1,GRASAS=1
+COM16|COMPUESTOS|Empanada de frijol con masa de maíz|1 unidad|240|MEDIO|N|N|N|N|HARINAS=1,PROTEINA=1,GRASAS=1
+COM17|COMPUESTOS|Tortilla de huevo con espinaca|1 unidad|175|MEDIO|N|N|N|S|PROTEINA=1,VEGETALES=0.5
+COM18|COMPUESTOS|Batido de yogur y moras|1 vaso|185|MEDIO|N|N|N|S|LACTEOS=1,FRUTAS=1
+COM19|COMPUESTOS|Ensalada de frutas con yogur|1 taza|190|MEDIO|N|N|N|S|FRUTAS=1,LACTEOS=1
+COM20|COMPUESTOS|Pollo empanizado con trigo y ensalada|1 plato|470|MEDIO|S|N|S|N|PROTEINA=2,HARINAS=1,VEGETALES=1
+COM21|COMPUESTOS|Prensadita de pollo|1 unidad|220|MEDIO|N|N|N|N|HARINAS=1,PROTEINA=1
+COM22|COMPUESTOS|Prensadita de queso|1 unidad|240|MEDIO|N|N|N|N|HARINAS=1,PROTEINA=1
+LIB01|LIBRES|Agua natural|1 vaso|0|BAJO|N|N|N|N|
+LIB02|LIBRES|Agua con gas sin azúcar|1 vaso|0|BAJO|N|N|N|N|
+LIB03|LIBRES|Agua con rodajas de pepino|1 vaso|2|BAJO|N|N|N|N|
+LIB04|LIBRES|Agua con unas gotas de limón|1 vaso|3|BAJO|N|N|N|N|
+LIB05|LIBRES|Café negro sin azúcar|1 taza|2|BAJO|N|N|N|N|
+LIB06|LIBRES|Café descafeinado sin azúcar|1 taza|2|BAJO|N|N|N|N|
+LIB07|LIBRES|Té negro sin azúcar|1 taza|2|BAJO|N|N|N|N|
+LIB08|LIBRES|Té verde sin azúcar|1 taza|2|BAJO|N|N|N|S|
+LIB09|LIBRES|Infusión de manzanilla sin azúcar|1 taza|2|BAJO|N|N|N|N|
+LIB10|LIBRES|Infusión de menta sin azúcar|1 taza|2|BAJO|N|N|N|N|
+LIB11|LIBRES|Agua de jamaica sin azúcar|1 taza|4|BAJO|N|N|N|S|
+LIB12|LIBRES|Infusión de jengibre sin azúcar|1 taza|3|BAJO|N|N|N|N|
+LIB13|LIBRES|Infusión de canela sin azúcar|1 taza|3|BAJO|N|N|N|N|
+LIB14|LIBRES|Gelatina sin azúcar|1/2 taza|10|BAJO|N|N|N|N|
+LIB15|LIBRES|Vinagre de manzana|1 cucharada|3|BAJO|N|N|N|N|
+LIB16|LIBRES|Vinagre de malta de cebada|1 cucharada|5|BAJO|S|N|N|N|
+LIB17|LIBRES|Jugo de limón como condimento|1 cucharada|4|BAJO|N|N|N|N|
+LIB18|LIBRES|Culantro fresco picado|2 cucharadas|1|BAJO|N|N|N|N|
+LIB19|LIBRES|Perejil fresco picado|2 cucharadas|3|BAJO|N|N|N|N|
+LIB20|LIBRES|Salsa de soya con trigo|1 cucharada|10|BAJO|S|N|S|N|
+BEB01|BEBIDAS_Y_SUPLEMENTOS|Aloe Beta|1 medida del catálogo|150|MEDIO|N|N|N|N|FRUTAS=1.5,GRASAS=1
+BEB02|BEBIDAS_Y_SUPLEMENTOS|Bebida de proteína lista para tomar|1 botella de 250 mL|150|MEDIO|N|N|N|N|PROTEINA=2
+BEB03|BEBIDAS_Y_SUPLEMENTOS|Suplemento de proteína en polvo|1 medida de 30 g|120|MEDIO|N|N|N|N|PROTEINA=2
+BEB04|BEBIDAS_Y_SUPLEMENTOS|Bebida deportiva de limón|1 botella de 250 mL|60|MEDIO|N|N|N|N|
+BEB05|BEBIDAS_Y_SUPLEMENTOS|Bebida de electrolitos sin azúcar|1 botella de 250 mL|5|MEDIO|N|N|N|N|
+BEB06|BEBIDAS_Y_SUPLEMENTOS|Bebida energética con azúcar|1 lata de 250 mL|110|MEDIO|N|N|N|N|
+BEB07|BEBIDAS_Y_SUPLEMENTOS|Bebida energética sin azúcar|1 lata de 250 mL|10|MEDIO|N|N|N|N|
+BEB08|BEBIDAS_Y_SUPLEMENTOS|Jugo de naranja envasado|1 vaso de 200 mL|95|MEDIO|N|N|N|N|FRUTAS=1
+BEB09|BEBIDAS_Y_SUPLEMENTOS|Jugo de manzana envasado|1 vaso de 200 mL|100|MEDIO|N|N|N|N|FRUTAS=1
+BEB10|BEBIDAS_Y_SUPLEMENTOS|Néctar de mango|1 vaso de 200 mL|120|MEDIO|N|N|N|N|FRUTAS=1.5
+BEB11|BEBIDAS_Y_SUPLEMENTOS|Bebida de frutos rojos|1 vaso de 200 mL|100|MEDIO|N|N|N|S|FRUTAS=1
+BEB12|BEBIDAS_Y_SUPLEMENTOS|Batido proteico de vainilla|1 botella de 250 mL|180|MEDIO|N|N|N|N|PROTEINA=2,LACTEOS=1
+BEB13|BEBIDAS_Y_SUPLEMENTOS|Batido proteico de chocolate|1 botella de 250 mL|190|MEDIO|N|N|N|N|PROTEINA=2,LACTEOS=1
+BEB14|BEBIDAS_Y_SUPLEMENTOS|Proteína de arveja en polvo|1 medida de 30 g|115|MEDIO|N|N|N|N|PROTEINA=2
+BEB15|BEBIDAS_Y_SUPLEMENTOS|Proteína de arroz en polvo|1 medida de 30 g|115|MEDIO|N|N|N|N|PROTEINA=2
+BEB16|BEBIDAS_Y_SUPLEMENTOS|Suplemento de fibra en polvo|1 medida de 10 g|25|MEDIO|N|S|N|N|
+BEB17|BEBIDAS_Y_SUPLEMENTOS|Suplemento de creatina sin sabor|1 medida de 5 g|0|MEDIO|N|N|N|N|
+BEB18|BEBIDAS_Y_SUPLEMENTOS|Gel energético de naranja|1 sobre de 30 g|100|MEDIO|N|N|N|N|HARINAS=1
+BEB19|BEBIDAS_Y_SUPLEMENTOS|Bebida de recuperación con malta de cebada|1 botella de 250 mL|200|MEDIO|S|N|N|N|HARINAS=1,PROTEINA=1
+BEB20|BEBIDAS_Y_SUPLEMENTOS|Suplemento de aceite de linaza|1 cucharadita|40|MEDIO|N|N|N|N|GRASAS=1
